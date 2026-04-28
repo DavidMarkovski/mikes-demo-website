@@ -711,6 +711,61 @@ img { max-width: 100%; display: block; }
   text-transform: uppercase;
 }
 
+/* ─── Bin hire grid ────────────────────────────────────────────── */
+.bin-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-dark);
+}
+.bin-card {
+  padding: 32px 28px;
+  border-right: 1px solid var(--line-dark);
+}
+.bin-grid .bin-card:last-child { border-right: none; }
+.bin-card__size {
+  font-family: var(--display);
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.bin-card__size sup {
+  font-size: 24px;
+  font-weight: 600;
+  vertical-align: top;
+  line-height: 1;
+}
+.bin-card__name {
+  font-family: var(--display);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-top: 8px;
+}
+.bin-card__desc {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-soft-dark);
+}
+.bin-card__meta {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-dark);
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft-dark);
+  font-family: var(--display);
+  font-weight: 600;
+}
+
 /* ─── Mobile ───────────────────────────────────────────────────── */
 @media (max-width: 960px) {
   .container, .container.wide, .container.narrow { padding: 0 24px; }
@@ -781,6 +836,10 @@ img { max-width: 100%; display: block; }
   .badges { grid-template-columns: 1fr 1fr; }
   .badge:nth-child(2) { border-right: none; }
   .badge:nth-child(1), .badge:nth-child(2) { border-bottom: 1px solid var(--line); }
+
+  .bin-grid { grid-template-columns: 1fr 1fr; }
+  .bin-card:nth-child(2) { border-right: none; }
+  .bin-card:nth-child(1), .bin-card:nth-child(2) { border-bottom: 1px solid var(--line-dark); }
 
   .cta-strip { flex-direction: column; align-items: flex-start; }
   .cta-strip__buttons { display: flex; gap: 8px; flex-wrap: wrap; }
